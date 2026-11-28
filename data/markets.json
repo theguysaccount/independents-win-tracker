@@ -187,13 +187,13 @@
      "label": "Yes",
      "last": 0.06,
      "open_interest": 3193.2,
-     "prev_price": 0.056,
+     "prev_price": 0.06,
      "price": 0.038,
      "question": "Will any independent or third-party candidate win an election in the U.S. House or Senate in 2026?",
      "resolved_at": "",
      "result": "",
      "volume": 12921.96,
-     "volume_24h": 70.24
+     "volume_24h": 0.0
     }
    ],
    "series": "KXUSINDEPENDENTCONGRESS",
@@ -332,7 +332,7 @@
  ],
  "discovered_at": "2026-11-28T07:32:54Z",
  "errors": [],
- "fetched_at": "2026-11-28T16:22:12Z",
+ "fetched_at": "2026-11-28T21:46:10Z",
  "races": [
   {
    "id": "HOUSEAKAL-26",
