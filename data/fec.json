@@ -1905,13 +1905,13 @@
    "ici": "C",
    "id": "H4FL17060",
    "independent": false,
-   "indiv": 117344.8,
+   "indiv": 114044.8,
    "major": true,
    "name": "Matthew Montavon",
    "name_raw": "MONTAVON, MATTHEW",
    "office": "H",
    "other_loans": 0.0,
-   "pac": 0.0,
+   "pac": 3300.0,
    "party": "DEM",
    "party_label": "DEM",
    "pcc": "C00924787",
@@ -11161,26 +11161,26 @@
    "state": "TN"
   },
   "H6TN08367": {
-   "coh": 6588.62,
-   "cvg_end": "2026-10-14",
+   "coh": 675.52,
+   "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 105720.36,
+   "disb": 135926.53,
    "district": "08",
    "ici": "C",
    "id": "H6TN08367",
    "independent": false,
-   "indiv": 107844.98,
+   "indiv": 126138.05,
    "major": true,
    "name": "Heidi Kuhn",
    "name_raw": "KUHN, HEIDI",
    "office": "H",
    "other_loans": 0.0,
-   "pac": 4399.0,
+   "pac": 10399.0,
    "party": "DEM",
    "party_label": "DEM",
    "pcc": "C00951509",
    "race": "TN-H-08",
-   "receipts": 112308.98,
+   "receipts": 136602.05,
    "self": 0.0,
    "state": "TN"
   },
@@ -16825,10 +16825,10 @@
    "state": "TN"
   },
   "S6TN00398": {
-   "coh": 500.0,
-   "cvg_end": "2026-10-14",
+   "coh": 0.0,
+   "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 26349.47,
+   "disb": 57398.94,
    "district": "00",
    "ici": "C",
    "id": "S6TN00398",
@@ -16844,8 +16844,8 @@
    "party_label": "Independent",
    "pcc": "C00943720",
    "race": "TN-S",
-   "receipts": 26349.47,
-   "self": 26349.47,
+   "receipts": 57398.94,
+   "self": 57398.94,
    "state": "TN"
   },
   "S6TX00362": {
@@ -17209,27 +17209,27 @@
    "state": "WV"
   },
   "S6WV00204": {
-   "coh": 1250.19,
-   "cvg_end": "2026-10-14",
+   "coh": 341.0,
+   "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 64037.02,
+   "disb": 102522.84,
    "district": "00",
    "ici": "",
    "id": "S6WV00204",
    "independent": false,
-   "indiv": 8035.37,
+   "indiv": 8339.65,
    "major": false,
    "name": "S Wilson",
    "name_raw": "WILSON, S. MARSHALL",
    "office": "S",
    "other_loans": 0.0,
-   "pac": 0.0,
+   "pac": 100.0,
    "party": "CON",
    "party_label": "CON",
    "pcc": "C00954263",
    "race": "WV-S",
-   "receipts": 65287.21,
-   "self": 57251.84,
+   "receipts": 102863.84,
+   "self": 94424.19,
    "state": "WV"
   },
   "S8ID00092": {
@@ -17335,7 +17335,7 @@
   "independent_filers_listed": 120
  },
  "cycle": 2026,
- "fetched_at": "2026-11-29T11:01:24Z",
+ "fetched_at": "2026-11-30T10:38:25Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18081,8 +18081,8 @@
   ],
   "TN-S": [
    "S0TN00169",
-   "S4TN00542",
    "S6TN00398",
+   "S4TN00542",
    "S6TN00372",
    "S6TN00380",
    "S6TN00364"
@@ -18266,11 +18266,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Sun, 29 Nov 2026 06:38:52 GMT",
+   "last_modified": "Mon, 30 Nov 2026 06:39:12 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Sun, 29 Nov 2026 06:38:40 GMT",
+   "last_modified": "Mon, 30 Nov 2026 06:38:59 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
