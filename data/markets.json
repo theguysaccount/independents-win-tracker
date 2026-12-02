@@ -181,14 +181,14 @@
    "id": "KXUSINDEPENDENTCONGRESS-26NOV03",
    "outcomes": [
     {
-     "ask": 0.063,
+     "ask": 0.065,
      "bid": 0.01,
      "id": "KXUSINDEPENDENTCONGRESS-26NOV03",
      "label": "Yes",
      "last": 0.06,
      "open_interest": 3193.2,
      "prev_price": 0.06,
-     "price": 0.0365,
+     "price": 0.0375,
      "question": "Will any independent or third-party candidate win an election in the U.S. House or Senate in 2026?",
      "resolved_at": "",
      "result": "",
@@ -330,9 +330,9 @@
    "url": "https://polymarket.com/event/which-party-will-win-the-senate-in-2026"
   }
  ],
- "discovered_at": "2026-12-01T12:18:42Z",
+ "discovered_at": "2026-12-02T11:20:59Z",
  "errors": [],
- "fetched_at": "2026-12-01T23:02:00Z",
+ "fetched_at": "2026-12-02T11:20:59Z",
  "races": [
   {
    "id": "HOUSEAKAL-26",
