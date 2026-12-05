@@ -330,9 +330,9 @@
    "url": "https://polymarket.com/event/which-party-will-win-the-senate-in-2026"
   }
  ],
- "discovered_at": "2026-12-04T08:38:17Z",
+ "discovered_at": "2026-12-05T07:52:18Z",
  "errors": [],
- "fetched_at": "2026-12-05T02:01:33Z",
+ "fetched_at": "2026-12-05T07:52:18Z",
  "races": [
   {
    "id": "HOUSEAKAL-26",
@@ -1288,136 +1288,6 @@
    "source": "polymarket",
    "title": "Nebraska Senate Election Winner",
    "url": "https://polymarket.com/event/nebraska-senate-election-winner"
-  },
-  {
-   "id": "SENATESD-26",
-   "outcomes": [
-    {
-     "ask": 1.0,
-     "bid": 0.0,
-     "cand_id": "S4SD00049",
-     "id": "SENATESD-26-R",
-     "label": "Mike Rounds",
-     "last": 0.999,
-     "open_interest": 268678.03,
-     "prev_price": 0.999,
-     "price": 1.0,
-     "question": "Will Republicans win the Senate race in South Dakota?",
-     "resolved_at": "2026-11-04T07:07:05Z",
-     "result": "yes",
-     "rules": "If a representative of the Republican party is sworn in as a Senator of South Dakota for the term beginning in 2027, then the market resolves to Yes.",
-     "status": "finalized",
-     "volume": 472920.56,
-     "volume_24h": 0.0
-    },
-    {
-     "ask": 1.0,
-     "bid": 0.0,
-     "cand_id": "S6SD01125",
-     "id": "SENATESD-26-D",
-     "label": "Julian Beaudion",
-     "last": 0.003,
-     "open_interest": 108023.14,
-     "prev_price": 0.003,
-     "price": 0.0,
-     "question": "Will Democratics win the Senate race in South Dakota?",
-     "resolved_at": "2026-11-04T07:07:05Z",
-     "result": "no",
-     "rules": "If a representative of the Democratic party is sworn in as a Senator of South Dakota for the term beginning in 2027, then the market resolves to Yes.",
-     "status": "finalized",
-     "volume": 139214.4,
-     "volume_24h": 0.0
-    },
-    {
-     "ask": 1.0,
-     "bid": 0.0,
-     "cand_id": "S6SD01117",
-     "id": "SENATESD-26-BBEN",
-     "label": "Brian Bengs",
-     "last": 0.01,
-     "open_interest": 320248.47,
-     "prev_price": 0.01,
-     "price": 0.0,
-     "question": "Will Brian Bengss win the Senate race in South Dakota?",
-     "resolved_at": "2026-11-04T07:07:05Z",
-     "result": "no",
-     "rules": "If Brian Bengs is sworn in as a Senator of South Dakota for the term beginning in 2027, then the market resolves to Yes.",
-     "status": "finalized",
-     "volume": 520497.07,
-     "volume_24h": 0.0
-    }
-   ],
-   "race": "SD-S",
-   "series": "SENATESD",
-   "source": "kalshi",
-   "title": "South Dakota Senate winner?",
-   "url": "https://kalshi.com/markets/senatesd/south-dakota-senate-winner/senatesd-26"
-  },
-  {
-   "id": "south-dakota-senate-election-winner",
-   "outcomes": [
-    {
-     "ask": 1.0,
-     "bid": 0.999,
-     "cand_id": "S4SD00049",
-     "day_change": 0.051,
-     "id": "630938",
-     "label": "Mike Rounds (R)",
-     "last": 0.999,
-     "liquidity": null,
-     "party_outcome": false,
-     "price": 1.0,
-     "question": "Will the Republicans win the South Dakota Senate race in 2026?",
-     "resolved_at": "2026-11-04T08:08:55Z",
-     "result": "yes",
-     "status": "closed",
-     "token": "90757273431062483956880101601137522271949785755347720675502304224330457712154",
-     "volume": 75331.34878200002,
-     "volume_24h": null
-    },
-    {
-     "ask": 0.001,
-     "bid": null,
-     "cand_id": null,
-     "day_change": null,
-     "id": "630937",
-     "label": "Democrat",
-     "last": 0.001,
-     "liquidity": null,
-     "party_outcome": false,
-     "price": 0.0,
-     "question": "Will the Democrats win the South Dakota Senate race in 2026?",
-     "resolved_at": "2026-11-04T08:08:55Z",
-     "result": "no",
-     "status": "closed",
-     "token": "67967023811721834738685695249992484419619114809767608640505747182577663027691",
-     "volume": 22204.63856,
-     "volume_24h": null
-    },
-    {
-     "ask": 0.001,
-     "bid": null,
-     "cand_id": "S6SD01117",
-     "day_change": -0.0545,
-     "id": "630939",
-     "label": "Brian Bengs (I)",
-     "last": 0.002,
-     "liquidity": null,
-     "party_outcome": false,
-     "price": 0.0,
-     "question": "Will Brian Bengs win the South Dakota Senate race in 2026?",
-     "resolved_at": "2026-11-04T08:08:55Z",
-     "result": "no",
-     "status": "closed",
-     "token": "85091920580146708593441393469155645206377351164316133922062262386625039242645",
-     "volume": 52196.153602999984,
-     "volume_24h": null
-    }
-   ],
-   "race": "SD-S",
-   "source": "polymarket",
-   "title": "South Dakota Senate Election Winner",
-   "url": "https://polymarket.com/event/south-dakota-senate-election-winner"
   }
  ]
 }
