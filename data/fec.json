@@ -1849,15 +1849,15 @@
    "state": "FL"
   },
   "H4FL13234": {
-   "coh": 25680.9,
-   "cvg_end": "2026-06-30",
+   "coh": 1653.15,
+   "cvg_end": "2026-09-30",
    "debts": 0.0,
-   "disb": 2500.0,
+   "disb": 33000.0,
    "district": "13",
    "ici": "C",
    "id": "H4FL13234",
    "independent": true,
-   "indiv": 21220.9,
+   "indiv": 27693.15,
    "major": false,
    "name": "Tony D'arrigo",
    "name_raw": "D'ARRIGO, TONY C",
@@ -1868,7 +1868,7 @@
    "party_label": "Independent",
    "pcc": "C00868547",
    "race": "FL-H-13",
-   "receipts": 28180.9,
+   "receipts": 34653.15,
    "self": 0.0,
    "state": "FL"
   },
@@ -12001,8 +12001,8 @@
    "state": "UT"
   },
   "H6UT02531": {
-   "coh": -2506.25,
-   "cvg_end": "2026-11-23",
+   "coh": 0.0,
+   "cvg_end": "2026-12-05",
    "debts": 0.0,
    "disb": 11454.6,
    "district": "02",
@@ -13705,26 +13705,26 @@
    "state": "KS"
   },
   "H8MA02041": {
-   "coh": 1878102.25,
-   "cvg_end": "2026-10-14",
+   "coh": 1509500.9,
+   "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 5095425.77,
+   "disb": 5756100.22,
    "district": "01",
    "ici": "I",
    "id": "H8MA02041",
    "independent": false,
-   "indiv": 709307.15,
+   "indiv": 771617.15,
    "major": true,
    "name": "Richard Neal",
    "name_raw": "NEAL, RICHARD E",
    "office": "H",
    "other_loans": 0.0,
-   "pac": 2091536.0,
+   "pac": 2253536.0,
    "party": "DEM",
    "party_label": "DEM",
    "pcc": "C00226522",
    "race": "MA-H-01",
-   "receipts": 3112617.01,
+   "receipts": 3404690.11,
    "self": 0.0,
    "state": "MA"
   },
@@ -16969,10 +16969,10 @@
    "state": "TN"
   },
   "S6TN00372": {
-   "coh": 706.97,
-   "cvg_end": "2026-10-14",
+   "coh": 306.34,
+   "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 15263.47,
+   "disb": 15664.1,
    "district": "00",
    "ici": "C",
    "id": "S6TN00372",
@@ -17449,15 +17449,15 @@
    "state": "ID"
   },
   "S8MA00268": {
-   "coh": 78521.98,
-   "cvg_end": "2026-10-14",
+   "coh": 33424.93,
+   "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 159433.7,
+   "disb": 204701.47,
    "district": "00",
    "ici": "C",
    "id": "S8MA00268",
    "independent": true,
-   "indiv": 228266.32,
+   "indiv": 228437.04,
    "major": false,
    "name": "Shiva Ayyadurai",
    "name_raw": "AYYADURAI, SHIVA DR",
@@ -17468,7 +17468,7 @@
    "party_label": "Independent",
    "pcc": "C00936542",
    "race": "MA-S",
-   "receipts": 239098.16,
+   "receipts": 239268.88,
    "self": 10831.84,
    "state": "MA"
   },
@@ -17527,7 +17527,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-05T07:52:20Z",
+ "fetched_at": "2026-12-06T08:43:36Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18468,11 +18468,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Sat, 05 Dec 2026 06:41:17 GMT",
+   "last_modified": "Sun, 06 Dec 2026 06:39:48 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Sat, 05 Dec 2026 06:41:05 GMT",
+   "last_modified": "Sun, 06 Dec 2026 06:39:35 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
