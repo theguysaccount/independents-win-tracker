@@ -11954,7 +11954,7 @@
   },
   "H6UT02473": {
    "coh": 760.67,
-   "cvg_end": "2026-10-14",
+   "cvg_end": "2026-11-23",
    "debts": 13640.0,
    "disb": 20327.33,
    "district": "02",
@@ -17527,7 +17527,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-06T08:43:36Z",
+ "fetched_at": "2026-12-07T07:55:46Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18468,11 +18468,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Sun, 06 Dec 2026 06:39:48 GMT",
+   "last_modified": "Mon, 07 Dec 2026 06:41:26 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Sun, 06 Dec 2026 06:39:35 GMT",
+   "last_modified": "Mon, 07 Dec 2026 06:41:14 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
