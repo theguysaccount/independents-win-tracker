@@ -4465,10 +4465,10 @@
    "state": "CO"
   },
   "H6CT03178": {
-   "coh": 67.54,
-   "cvg_end": "2026-10-14",
+   "coh": -4552.26,
+   "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 11243.45,
+   "disb": 15763.25,
    "district": "03",
    "ici": "C",
    "id": "H6CT03178",
@@ -5474,9 +5474,9 @@
   },
   "H6FL17081": {
    "coh": 3140.66,
-   "cvg_end": "2026-10-14",
-   "debts": 17560.61,
-   "disb": 29346.89,
+   "cvg_end": "2026-11-23",
+   "debts": 25761.67,
+   "disb": 31875.1,
    "district": "17",
    "ici": "C",
    "id": "H6FL17081",
@@ -5492,8 +5492,8 @@
    "party_label": "No Party Affiliation",
    "pcc": "C00949198",
    "race": "FL-H-17",
-   "receipts": 32487.55,
-   "self": 32387.55,
+   "receipts": 35015.76,
+   "self": 34915.76,
    "state": "FL"
   },
   "H6FL18097": {
@@ -5857,15 +5857,15 @@
    "state": "FL"
   },
   "H6FL19319": {
-   "coh": 651.43,
-   "cvg_end": "2026-10-14",
+   "coh": 751.43,
+   "cvg_end": "2026-11-23",
    "debts": 8000.0,
    "disb": 7348.57,
    "district": "19",
    "ici": "O",
    "id": "H6FL19319",
    "independent": true,
-   "indiv": 0.0,
+   "indiv": 100.0,
    "major": false,
    "name": "Seth Haskin",
    "name_raw": "HASKIN, SETH",
@@ -5876,7 +5876,7 @@
    "party_label": "No Party Affiliation",
    "pcc": "C00950402",
    "race": "FL-H-19",
-   "receipts": 8000.0,
+   "receipts": 8100.0,
    "self": 8000.0,
    "state": "FL"
   },
@@ -8186,7 +8186,7 @@
   },
   "H6MT02150": {
    "coh": 0.0,
-   "cvg_end": "2026-11-23",
+   "cvg_end": "2026-12-07",
    "debts": 0.0,
    "disb": 30687.62,
    "district": "02",
@@ -13585,10 +13585,10 @@
    "state": "FL"
   },
   "H8IA02043": {
-   "coh": 261903.38,
+   "coh": 259903.38,
    "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 9835030.67,
+   "disb": 9837030.67,
    "district": "01",
    "ici": "I",
    "id": "H8IA02043",
@@ -17161,15 +17161,15 @@
    "state": "TX"
   },
   "S6TX00495": {
-   "coh": 1435.7,
-   "cvg_end": "2026-10-14",
+   "coh": 0.0,
+   "cvg_end": "2026-12-01",
    "debts": 0.0,
-   "disb": 26292.33,
+   "disb": 28350.38,
    "district": "00",
    "ici": "C",
    "id": "S6TX00495",
    "independent": true,
-   "indiv": 14261.58,
+   "indiv": 14366.3,
    "major": false,
    "name": "Jade Simmons",
    "name_raw": "SIMMONS, JADE",
@@ -17180,8 +17180,8 @@
    "party_label": "Independent",
    "pcc": "C00923201",
    "race": "TX-S",
-   "receipts": 27728.03,
-   "self": 13466.45,
+   "receipts": 28350.38,
+   "self": 13984.08,
    "state": "TX"
   },
   "S6TX00511": {
@@ -17527,7 +17527,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-07T07:55:46Z",
+ "fetched_at": "2026-12-08T07:33:24Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18468,11 +18468,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Mon, 07 Dec 2026 06:41:26 GMT",
+   "last_modified": "Tue, 08 Dec 2026 06:41:46 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Mon, 07 Dec 2026 06:41:14 GMT",
+   "last_modified": "Tue, 08 Dec 2026 06:41:34 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
