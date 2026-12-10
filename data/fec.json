@@ -4297,10 +4297,10 @@
    "state": "CO"
   },
   "H6CO01356": {
-   "coh": 3628.66,
-   "cvg_end": "2026-11-23",
-   "debts": 25000.0,
-   "disb": 255901.4,
+   "coh": 0.0,
+   "cvg_end": "2026-12-09",
+   "debts": 0.0,
+   "disb": 259649.77,
    "district": "01",
    "ici": "C",
    "id": "H6CO01356",
@@ -4316,7 +4316,7 @@
    "party_label": "Unaffiliated",
    "pcc": "C00956516",
    "race": "CO-H-01",
-   "receipts": 259530.06,
+   "receipts": 259649.77,
    "self": 52000.0,
    "state": "CO"
   },
@@ -9913,15 +9913,15 @@
    "state": "NY"
   },
   "H6NY12313": {
-   "coh": 6086.87,
-   "cvg_end": "2026-09-30",
-   "debts": 55661.02,
+   "coh": 6182.57,
+   "cvg_end": "2026-11-23",
+   "debts": 55889.97,
    "disb": 52277.25,
    "district": "12",
    "ici": "O",
    "id": "H6NY12313",
    "independent": false,
-   "indiv": 4062.2,
+   "indiv": 4157.9,
    "major": false,
    "name": "Wilneida Negron",
    "name_raw": "NEGRON, WILNEIDA",
@@ -9932,7 +9932,7 @@
    "party_label": "IDP",
    "pcc": "C00927095",
    "race": "NY-H-12",
-   "receipts": 57807.2,
+   "receipts": 57902.9,
    "self": 53745.0,
    "state": "NY"
   },
@@ -17527,7 +17527,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-09T12:48:05Z",
+ "fetched_at": "2026-12-10T08:11:44Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18468,11 +18468,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Wed, 09 Dec 2026 06:41:02 GMT",
+   "last_modified": "Thu, 10 Dec 2026 06:40:37 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Wed, 09 Dec 2026 06:40:49 GMT",
+   "last_modified": "Thu, 10 Dec 2026 06:40:25 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }

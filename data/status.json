@@ -1,28 +1,28 @@
 {
  "fec": {
-  "checked_at": "2026-12-10T04:10:25Z",
+  "checked_at": "2026-12-10T08:11:41Z",
   "error": "",
-  "last_changed": "2026-12-09T12:48:02Z",
-  "last_success": "2026-12-10T04:10:25Z",
-  "note": "FEC bulk files unchanged",
+  "last_changed": "2026-12-10T08:11:41Z",
+  "last_success": "2026-12-10T08:11:41Z",
+  "note": "122 independent filers listed",
   "ok": true,
   "warnings": []
  },
  "markets": {
-  "checked_at": "2026-12-10T04:10:25Z",
+  "checked_at": "2026-12-10T08:11:41Z",
   "error": "",
-  "last_changed": "2026-12-10T04:10:25Z",
-  "last_success": "2026-12-10T04:10:25Z",
-  "note": "15 race markets (0 stale), 34 independent outcomes, 6 aggregate markets",
+  "last_changed": "2026-12-10T08:11:41Z",
+  "last_success": "2026-12-10T08:11:41Z",
+  "note": "kalshi discovery: 9 events; polymarket discovery: 6 events; 15 race markets (0 stale), 34 independent outcomes, 6 aggregate markets",
   "ok": true,
   "warnings": []
  },
  "votes": {
-  "checked_at": "2026-12-10T04:10:25Z",
+  "checked_at": "2026-12-10T08:11:41Z",
   "error": "",
-  "last_changed": "2026-12-10T04:10:25Z",
-  "last_success": "2026-12-10T04:10:25Z",
-  "note": "557 members, 1363 party-unity votes",
+  "last_changed": "2026-12-10T08:11:41Z",
+  "last_success": "2026-12-10T08:11:41Z",
+  "note": "557 members, 1373 party-unity votes",
   "ok": true,
   "warnings": []
  }
