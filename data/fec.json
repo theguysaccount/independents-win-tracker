@@ -1609,15 +1609,15 @@
    "state": "WA"
   },
   "H2WA05097": {
-   "coh": 47.64,
-   "cvg_end": "2026-07-15",
-   "debts": 18257.35,
-   "disb": 16405.83,
+   "coh": 14.35,
+   "cvg_end": "2026-09-30",
+   "debts": 18154.65,
+   "disb": 16775.94,
    "district": "05",
    "ici": "C",
    "id": "H2WA05097",
    "independent": true,
-   "indiv": 10656.15,
+   "indiv": 10992.97,
    "major": false,
    "name": "Ann Danimus",
    "name_raw": "DANIMUS, ANN MARIE",
@@ -1628,7 +1628,7 @@
    "party_label": "Independent",
    "pcc": "C00791236",
    "race": "WA-H-05",
-   "receipts": 16430.53,
+   "receipts": 16767.35,
    "self": 5745.6,
    "state": "WA"
   },
@@ -8905,10 +8905,10 @@
    "state": "NJ"
   },
   "H6NJ11187": {
-   "coh": 2069.41,
-   "cvg_end": "2026-09-30",
+   "coh": 56.0,
+   "cvg_end": "2026-12-13",
    "debts": 0.0,
-   "disb": 24902.09,
+   "disb": 26915.5,
    "district": "11",
    "ici": "C",
    "id": "H6NJ11187",
@@ -17527,7 +17527,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-13T07:58:42Z",
+ "fetched_at": "2026-12-14T14:10:19Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18468,11 +18468,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Sun, 13 Dec 2026 06:41:05 GMT",
+   "last_modified": "Mon, 14 Dec 2026 06:42:08 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Sun, 13 Dec 2026 06:40:53 GMT",
+   "last_modified": "Mon, 14 Dec 2026 06:41:56 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
