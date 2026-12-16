@@ -1,27 +1,27 @@
 {
  "fec": {
-  "checked_at": "2026-12-16T16:02:52Z",
+  "checked_at": "2026-12-16T18:51:12Z",
   "error": "",
   "last_changed": "2026-12-16T07:58:00Z",
-  "last_success": "2026-12-16T16:02:52Z",
+  "last_success": "2026-12-16T18:51:12Z",
   "note": "FEC bulk files unchanged",
   "ok": true,
   "warnings": []
  },
  "markets": {
-  "checked_at": "2026-12-16T16:02:52Z",
+  "checked_at": "2026-12-16T18:51:12Z",
   "error": "",
-  "last_changed": "2026-12-16T16:02:52Z",
-  "last_success": "2026-12-16T16:02:52Z",
+  "last_changed": "2026-12-16T18:51:12Z",
+  "last_success": "2026-12-16T18:51:12Z",
   "note": "15 race markets (0 stale), 34 independent outcomes, 6 aggregate markets",
   "ok": true,
   "warnings": []
  },
  "votes": {
-  "checked_at": "2026-12-16T16:02:52Z",
+  "checked_at": "2026-12-16T18:51:12Z",
   "error": "",
   "last_changed": "2026-12-16T07:58:00Z",
-  "last_success": "2026-12-16T16:02:52Z",
+  "last_success": "2026-12-16T18:51:12Z",
   "note": "Voteview files unchanged",
   "ok": true,
   "warnings": []
