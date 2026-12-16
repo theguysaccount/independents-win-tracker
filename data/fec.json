@@ -9889,15 +9889,15 @@
    "state": "NY"
   },
   "H6NY12297": {
-   "coh": 13925.92,
-   "cvg_end": "2026-10-14",
+   "coh": 14194.89,
+   "cvg_end": "2026-11-23",
    "debts": 25361.68,
-   "disb": 23912.36,
+   "disb": 26273.8,
    "district": "12",
    "ici": "O",
    "id": "H6NY12297",
    "independent": true,
-   "indiv": 21020.13,
+   "indiv": 21787.44,
    "major": false,
    "name": "Karen Ortiz",
    "name_raw": "ORTIZ, KAREN",
@@ -9908,8 +9908,8 @@
    "party_label": "Independent",
    "pcc": "C00928283",
    "race": "NY-H-12",
-   "receipts": 47330.11,
-   "self": 26309.98,
+   "receipts": 49960.52,
+   "self": 28173.08,
    "state": "NY"
   },
   "H6NY12313": {
@@ -11089,10 +11089,10 @@
    "state": "TN"
   },
   "H6TN06288": {
-   "coh": 2670.23,
-   "cvg_end": "2026-11-23",
-   "debts": 5100.0,
-   "disb": 2429.77,
+   "coh": 0.0,
+   "cvg_end": "2026-12-15",
+   "debts": 0.0,
+   "disb": 5100.0,
    "district": "07",
    "ici": "O",
    "id": "H6TN06288",
@@ -16542,7 +16542,7 @@
    "debts": 0.0,
    "disb": 74823606.35,
    "district": "00",
-   "ici": "C",
+   "ici": "I",
    "id": "S6OH00163",
    "independent": false,
    "indiv": 65389459.58,
@@ -17527,7 +17527,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-15T11:28:38Z",
+ "fetched_at": "2026-12-16T07:58:02Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18468,11 +18468,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Tue, 15 Dec 2026 06:42:13 GMT",
+   "last_modified": "Wed, 16 Dec 2026 06:40:42 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Tue, 15 Dec 2026 06:42:01 GMT",
+   "last_modified": "Wed, 16 Dec 2026 06:40:28 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
