@@ -5545,7 +5545,7 @@
    "state": "FL"
   },
   "H6FL18204": {
-   "coh": -3754.82,
+   "coh": 928.34,
    "cvg_end": "2026-11-23",
    "debts": 0.0,
    "disb": 34945.78,
@@ -5553,7 +5553,7 @@
    "ici": "C",
    "id": "H6FL18204",
    "independent": true,
-   "indiv": 26170.96,
+   "indiv": 30469.12,
    "major": false,
    "name": "Deva Simmons",
    "name_raw": "SIMMONS, DEVA",
@@ -5564,7 +5564,7 @@
    "party_label": "No Party Affiliation",
    "pcc": "C00918920",
    "race": "FL-H-18",
-   "receipts": 31190.96,
+   "receipts": 35874.12,
    "self": 0.0,
    "state": "FL"
   },
@@ -17522,12 +17522,12 @@
   }
  },
  "counts": {
-  "candidates_2026": 2566,
+  "candidates_2026": 2565,
   "independent_filers": 133,
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-16T07:58:02Z",
+ "fetched_at": "2026-12-17T07:05:07Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18468,11 +18468,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Wed, 16 Dec 2026 06:40:42 GMT",
+   "last_modified": "Thu, 17 Dec 2026 06:40:02 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Wed, 16 Dec 2026 06:40:28 GMT",
+   "last_modified": "Thu, 17 Dec 2026 06:39:50 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
