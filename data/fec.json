@@ -1153,7 +1153,7 @@
    "state": "MS"
   },
   "H2NE01118": {
-   "coh": 4649.03,
+   "coh": 4924.03,
    "cvg_end": "2026-11-23",
    "debts": 6045.9,
    "disb": 3274425.46,
@@ -1161,18 +1161,18 @@
    "ici": "I",
    "id": "H2NE01118",
    "independent": false,
-   "indiv": 1320967.49,
+   "indiv": 1321742.49,
    "major": true,
    "name": "Mike Flood",
    "name_raw": "FLOOD, MIKE",
    "office": "H",
    "other_loans": 0.0,
-   "pac": 1496877.38,
+   "pac": 1496377.38,
    "party": "REP",
    "party_label": "REP",
    "pcc": "C00801241",
    "race": "NE-H-01",
-   "receipts": 3058292.72,
+   "receipts": 3058567.72,
    "self": 0.0,
    "state": "NE"
   },
@@ -9937,10 +9937,10 @@
    "state": "NY"
   },
   "H6NY12347": {
-   "coh": 18223.25,
-   "cvg_end": "2026-09-30",
-   "debts": 1670000.0,
-   "disb": 7079270.11,
+   "coh": 428.48,
+   "cvg_end": "2026-12-18",
+   "debts": 0.0,
+   "disb": 7097300.63,
    "district": "12",
    "ici": "O",
    "id": "H6NY12347",
@@ -9956,7 +9956,7 @@
    "party_label": "DEM",
    "pcc": "C00931527",
    "race": "NY-H-12",
-   "receipts": 7097493.36,
+   "receipts": 7097729.11,
    "self": 2000000.0,
    "state": "NY"
   },
@@ -10321,26 +10321,26 @@
    "state": "NY"
   },
   "H6OH04082": {
-   "coh": 1816600.24,
+   "coh": 1829100.24,
    "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 11829690.85,
+   "disb": 11838690.85,
    "district": "04",
    "ici": "I",
    "id": "H6OH04082",
    "independent": false,
-   "indiv": 4135539.46,
+   "indiv": 4136539.46,
    "major": true,
    "name": "James Jordan",
    "name_raw": "JORDAN, JAMES D.",
    "office": "H",
    "other_loans": 0.0,
-   "pac": 680065.34,
+   "pac": 690565.34,
    "party": "REP",
    "party_label": "REP",
    "pcc": "C00416594",
    "race": "OH-H-04",
-   "receipts": 6159410.5,
+   "receipts": 6180910.5,
    "self": 0.0,
    "state": "OH"
   },
@@ -17527,7 +17527,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-18T08:05:39Z",
+ "fetched_at": "2026-12-19T06:59:41Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18468,11 +18468,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Fri, 18 Dec 2026 06:42:03 GMT",
+   "last_modified": "Sat, 19 Dec 2026 06:42:39 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Fri, 18 Dec 2026 06:41:51 GMT",
+   "last_modified": "Sat, 19 Dec 2026 06:42:27 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
