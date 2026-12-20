@@ -16945,8 +16945,8 @@
    "state": "RI"
   },
   "S6TN00364": {
-   "coh": -2083.01,
-   "cvg_end": "2026-10-14",
+   "coh": 150.0,
+   "cvg_end": "2026-11-23",
    "debts": 0.0,
    "disb": 7510.87,
    "district": "00",
@@ -17527,7 +17527,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-19T06:59:41Z",
+ "fetched_at": "2026-12-20T08:46:01Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18468,11 +18468,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Sat, 19 Dec 2026 06:42:39 GMT",
+   "last_modified": "Sun, 20 Dec 2026 06:39:30 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Sat, 19 Dec 2026 06:42:27 GMT",
+   "last_modified": "Sun, 20 Dec 2026 06:39:18 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
