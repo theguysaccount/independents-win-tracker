@@ -17527,7 +17527,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-21T08:56:56Z",
+ "fetched_at": "2026-12-22T07:58:42Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18468,11 +18468,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Mon, 21 Dec 2026 06:42:09 GMT",
+   "last_modified": "Tue, 22 Dec 2026 06:42:28 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Mon, 21 Dec 2026 06:41:56 GMT",
+   "last_modified": "Tue, 22 Dec 2026 06:42:16 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
