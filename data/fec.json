@@ -9697,10 +9697,10 @@
    "state": "NY"
   },
   "H6NY12180": {
-   "coh": 35616.48,
-   "cvg_end": "2026-09-30",
+   "coh": 0.59,
+   "cvg_end": "2026-12-21",
    "debts": 0.0,
-   "disb": 1157696.73,
+   "disb": 1193312.62,
    "district": "12",
    "ici": "O",
    "id": "H6NY12180",
@@ -14785,10 +14785,10 @@
    "state": "FL"
   },
   "S6FL00798": {
-   "coh": 16404.4,
+   "coh": 17404.4,
    "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 996554.1,
+   "disb": 995554.1,
    "district": "00",
    "ici": "C",
    "id": "S6FL00798",
@@ -17527,7 +17527,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-22T07:58:42Z",
+ "fetched_at": "2026-12-23T07:55:01Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18468,11 +18468,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Tue, 22 Dec 2026 06:42:28 GMT",
+   "last_modified": "Wed, 23 Dec 2026 06:43:28 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Tue, 22 Dec 2026 06:42:16 GMT",
+   "last_modified": "Wed, 23 Dec 2026 06:43:15 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
