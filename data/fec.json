@@ -912,6 +912,30 @@
    "self": 103000.0,
    "state": "FL"
   },
+  "H2FL24037": {
+   "coh": 0.0,
+   "cvg_end": "2026-09-30",
+   "debts": 0.0,
+   "disb": 6933.97,
+   "district": "26",
+   "ici": "O",
+   "id": "H2FL24037",
+   "independent": false,
+   "indiv": 5679.0,
+   "major": true,
+   "name": "Christine Sanon-Jules",
+   "name_raw": "SANON-JULES, CHRISTINE ALEXANDRIA",
+   "office": "H",
+   "other_loans": 0.0,
+   "pac": 0.0,
+   "party": "DEM",
+   "party_label": "DEM",
+   "pcc": "C00691832",
+   "race": "FL-H-26",
+   "receipts": 6929.0,
+   "self": 0.0,
+   "state": "FL"
+  },
   "H2FL25018": {
    "coh": 1190477.79,
    "cvg_end": "2026-11-23",
@@ -6265,10 +6289,10 @@
    "state": "FL"
   },
   "H6FL22206": {
-   "coh": 20798.93,
-   "cvg_end": "2026-09-30",
-   "debts": 4699999.0,
-   "disb": 5027682.35,
+   "coh": 0.0,
+   "cvg_end": "2026-11-23",
+   "debts": 4662303.0,
+   "disb": 5095681.28,
    "district": "22",
    "ici": "C",
    "id": "H6FL22206",
@@ -6284,7 +6308,7 @@
    "party_label": "REP",
    "pcc": "C00950964",
    "race": "FL-H-22",
-   "receipts": 5048481.28,
+   "receipts": 5095681.28,
    "self": 4716317.36,
    "state": "FL"
   },
@@ -9145,10 +9169,10 @@
    "state": "NJ"
   },
   "H6NJ11294": {
-   "coh": 9352.73,
-   "cvg_end": "2026-06-30",
+   "coh": -1946.44,
+   "cvg_end": "2026-12-23",
    "debts": 0.0,
-   "disb": 101803.56,
+   "disb": 113102.73,
    "district": "11",
    "ici": "C",
    "id": "H6NJ11294",
@@ -17522,12 +17546,12 @@
   }
  },
  "counts": {
-  "candidates_2026": 2565,
+  "candidates_2026": 2566,
   "independent_filers": 133,
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-23T07:55:01Z",
+ "fetched_at": "2026-12-24T08:53:42Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -17788,7 +17812,8 @@
    "H2FL25018",
    "H6FL26058",
    "H6FL26041",
-   "H6FL26074"
+   "H6FL26074",
+   "H2FL24037"
   ],
   "FL-S": [
    "S6FL00855",
@@ -18468,11 +18493,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Wed, 23 Dec 2026 06:43:28 GMT",
+   "last_modified": "Thu, 24 Dec 2026 06:41:36 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Wed, 23 Dec 2026 06:43:15 GMT",
+   "last_modified": "Thu, 24 Dec 2026 06:41:23 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
