@@ -17546,12 +17546,12 @@
   }
  },
  "counts": {
-  "candidates_2026": 2566,
+  "candidates_2026": 2567,
   "independent_filers": 133,
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-24T08:53:42Z",
+ "fetched_at": "2026-12-25T09:01:59Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18493,11 +18493,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Thu, 24 Dec 2026 06:41:36 GMT",
+   "last_modified": "Fri, 25 Dec 2026 06:41:17 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Thu, 24 Dec 2026 06:41:23 GMT",
+   "last_modified": "Fri, 25 Dec 2026 06:41:05 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
