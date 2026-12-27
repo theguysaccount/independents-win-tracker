@@ -330,9 +330,9 @@
    "url": "https://polymarket.com/event/which-party-will-win-the-senate-in-2026"
   }
  ],
- "discovered_at": "2026-12-26T08:40:48Z",
+ "discovered_at": "2026-12-27T05:29:18Z",
  "errors": [],
- "fetched_at": "2026-12-27T02:35:40Z",
+ "fetched_at": "2026-12-27T05:29:18Z",
  "races": [
   {
    "id": "HOUSEAKAL-26",
@@ -540,15 +540,6 @@
    "url": "https://polymarket.com/event/ca-06-house-election-winner"
   },
   {
-   "id": "HOUSEIA1-26",
-   "outcomes": [],
-   "race": "IA-H-01",
-   "series": "HOUSEIA1",
-   "source": "kalshi",
-   "title": "IA-01 House winner?",
-   "url": "https://kalshi.com/markets/houseia1/ia-01-house-winner/houseia1-26"
-  },
-  {
    "id": "KXHOUSERACE-ID01-26",
    "outcomes": [],
    "race": "ID-H-01",
@@ -680,15 +671,6 @@
    "url": "https://polymarket.com/event/idaho-senate-election-winner"
   },
   {
-   "id": "KXHOUSERACE-IL04-26",
-   "outcomes": [],
-   "race": "IL-H-04",
-   "series": "KXHOUSERACE",
-   "source": "kalshi",
-   "title": "IL-04 House winner?",
-   "url": "https://kalshi.com/markets/kxhouserace/il-04-house-winner/kxhouserace-il04-26"
-  },
-  {
    "id": "SENATEMT-26",
    "outcomes": [],
    "race": "MT-S",
@@ -763,15 +745,6 @@
    "source": "polymarket",
    "title": "Montana Senate Election Winner",
    "url": "https://polymarket.com/event/montana-senate-election-winner"
-  },
-  {
-   "id": "KXHOUSERACE-NE01-26",
-   "outcomes": [],
-   "race": "NE-H-01",
-   "series": "KXHOUSERACE",
-   "source": "kalshi",
-   "title": "NE-01 House winner?",
-   "url": "https://kalshi.com/markets/kxhouserace/ne-01-house-winner/kxhouserace-ne01-26"
   },
   {
    "id": "SENATENE-26",
