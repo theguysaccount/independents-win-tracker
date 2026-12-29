@@ -889,10 +889,10 @@
    "state": "FL"
   },
   "H2FL20159": {
-   "coh": 8229.26,
+   "coh": -5320.74,
    "cvg_end": "2026-09-30",
    "debts": 161000.0,
-   "disb": 467340.44,
+   "disb": 480890.44,
    "district": "20",
    "ici": "C",
    "id": "H2FL20159",
@@ -2113,10 +2113,10 @@
    "state": "IA"
   },
   "H4MA01091": {
-   "coh": 44954.16,
-   "cvg_end": "2026-11-23",
+   "coh": 0.0,
+   "cvg_end": "2026-12-31",
    "debts": 575000.0,
-   "disb": 1560693.54,
+   "disb": 1605647.7,
    "district": "01",
    "ici": "C",
    "id": "H4MA01091",
@@ -2881,26 +2881,26 @@
    "state": "WA"
   },
   "H4WA05168": {
-   "coh": 14047.24,
-   "cvg_end": "2026-11-23",
-   "debts": 13506.7,
-   "disb": 998505.77,
+   "coh": 0.0,
+   "cvg_end": "2026-12-31",
+   "debts": 0.0,
+   "disb": 1020529.01,
    "district": "05",
    "ici": "C",
    "id": "H4WA05168",
    "independent": false,
-   "indiv": 926877.6,
+   "indiv": 928353.6,
    "major": true,
    "name": "Carmela Conroy",
    "name_raw": "CONROY, CARMELA",
    "office": "H",
    "other_loans": 0.0,
-   "pac": 51689.73,
+   "pac": 56689.73,
    "party": "DEM",
    "party_label": "DEM",
    "pcc": "C00849794",
    "race": "WA-H-05",
-   "receipts": 999411.42,
+   "receipts": 1007387.42,
    "self": 10837.39,
    "state": "WA"
   },
@@ -4420,12 +4420,12 @@
    "coh": -94241.56,
    "cvg_end": "2026-11-23",
    "debts": 175184.19,
-   "disb": 204102.76,
+   "disb": 202924.85,
    "district": "06",
    "ici": "C",
    "id": "H6CO06116",
    "independent": true,
-   "indiv": 750.0,
+   "indiv": 650.0,
    "major": false,
    "name": "Samir Witta",
    "name_raw": "WITTA, SAMIR EZZELDIN DR.",
@@ -4436,8 +4436,8 @@
    "party_label": "Unaffiliated",
    "pcc": "C00926907",
    "race": "CO-H-06",
-   "receipts": 109761.2,
-   "self": 109011.2,
+   "receipts": 170541.86,
+   "self": 169891.86,
    "state": "CO"
   },
   "H6CO06157": {
@@ -10945,10 +10945,10 @@
    "state": "PA"
   },
   "H6PA10174": {
-   "coh": 5108.5,
-   "cvg_end": "2026-09-30",
-   "debts": 57025.0,
-   "disb": 61457.37,
+   "coh": 0.0,
+   "cvg_end": "2026-12-28",
+   "debts": 0.0,
+   "disb": 66566.47,
    "district": "10",
    "ici": "C",
    "id": "H6PA10174",
@@ -10964,7 +10964,7 @@
    "party_label": "Independent",
    "pcc": "C00917021",
    "race": "PA-H-10",
-   "receipts": 66565.87,
+   "receipts": 66566.47,
    "self": 51945.0,
    "state": "PA"
   },
@@ -14857,26 +14857,26 @@
    "state": "FL"
   },
   "S6FL00830": {
-   "coh": 228262.41,
+   "coh": 220332.13,
    "cvg_end": "2026-11-23",
    "debts": 449303.63,
-   "disb": 15512040.04,
+   "disb": 15515970.32,
    "district": "00",
    "ici": "C",
    "id": "S6FL00830",
    "independent": false,
-   "indiv": 15003752.29,
+   "indiv": 15001472.29,
    "major": true,
    "name": "Angela Nixon",
    "name_raw": "NIXON, ANGELA",
    "office": "S",
    "other_loans": 0.0,
-   "pac": 328845.16,
+   "pac": 324345.16,
    "party": "DEM",
    "party_label": "DEM",
    "pcc": "C00915041",
    "race": "FL-S",
-   "receipts": 15743082.45,
+   "receipts": 15736302.45,
    "self": 0.0,
    "state": "FL"
   },
@@ -15673,7 +15673,7 @@
    "state": "MA"
   },
   "S6MA00288": {
-   "coh": 3134.27,
+   "coh": 2714.74,
    "cvg_end": "2026-11-23",
    "debts": 542.63,
    "disb": 292578.69,
@@ -15692,7 +15692,7 @@
    "party_label": "Other",
    "pcc": "C00920793",
    "race": "MA-S",
-   "receipts": 295712.96,
+   "receipts": 295293.43,
    "self": 620.0,
    "state": "MA"
   },
@@ -17551,7 +17551,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-28T08:08:37Z",
+ "fetched_at": "2026-12-29T10:02:51Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18493,11 +18493,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Mon, 28 Dec 2026 06:43:35 GMT",
+   "last_modified": "Tue, 29 Dec 2026 06:40:12 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Mon, 28 Dec 2026 06:43:22 GMT",
+   "last_modified": "Tue, 29 Dec 2026 06:40:00 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
