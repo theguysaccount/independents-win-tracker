@@ -16945,10 +16945,10 @@
    "state": "RI"
   },
   "S6RI00288": {
-   "coh": 6888.22,
-   "cvg_end": "2026-11-23",
-   "debts": 42050.0,
-   "disb": 118332.71,
+   "coh": 0.0,
+   "cvg_end": "2026-12-11",
+   "debts": 0.0,
+   "disb": 125404.8,
    "district": "00",
    "ici": "C",
    "id": "S6RI00288",
@@ -16964,7 +16964,7 @@
    "party_label": "Independent",
    "pcc": "C00949982",
    "race": "RI-S",
-   "receipts": 125220.93,
+   "receipts": 125404.8,
    "self": 122050.0,
    "state": "RI"
   },
@@ -17546,12 +17546,12 @@
   }
  },
  "counts": {
-  "candidates_2026": 2567,
+  "candidates_2026": 2566,
   "independent_filers": 133,
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-29T10:02:51Z",
+ "fetched_at": "2026-12-30T08:30:38Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18493,11 +18493,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Tue, 29 Dec 2026 06:40:12 GMT",
+   "last_modified": "Wed, 30 Dec 2026 06:39:54 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Tue, 29 Dec 2026 06:40:00 GMT",
+   "last_modified": "Wed, 30 Dec 2026 06:39:42 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
