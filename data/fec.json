@@ -2572,7 +2572,7 @@
    "coh": 2151897.46,
    "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 937870.86,
+   "disb": 938363.0,
    "district": "01",
    "ici": "I",
    "id": "H4RI01265",
@@ -2583,12 +2583,12 @@
    "name_raw": "AMO, GABRIEL F",
    "office": "H",
    "other_loans": 0.0,
-   "pac": 894421.85,
+   "pac": 894913.99,
    "party": "DEM",
    "party_label": "DEM",
    "pcc": "C00838060",
    "race": "RI-H-01",
-   "receipts": 2155120.83,
+   "receipts": 2155612.97,
    "self": 0.0,
    "state": "RI"
   },
@@ -3577,15 +3577,15 @@
    "state": "CA"
   },
   "H6CA30250": {
-   "coh": 2836.25,
-   "cvg_end": "2026-11-23",
-   "debts": 104500.0,
-   "disb": 127145.55,
+   "coh": 0.0,
+   "cvg_end": "2026-12-30",
+   "debts": 0.0,
+   "disb": 130558.34,
    "district": "30",
    "ici": "C",
    "id": "H6CA30250",
    "independent": false,
-   "indiv": 20323.86,
+   "indiv": 20900.4,
    "major": true,
    "name": "Scott Meyers",
    "name_raw": "MEYERS, SCOTT ALAN",
@@ -3596,7 +3596,7 @@
    "party_label": "REP",
    "pcc": "C00937912",
    "race": "CA-H-30",
-   "receipts": 129981.8,
+   "receipts": 130558.34,
    "self": 104800.0,
    "state": "CA"
   },
@@ -4417,10 +4417,10 @@
    "state": "CO"
   },
   "H6CO06116": {
-   "coh": -94241.56,
+   "coh": 4650.77,
    "cvg_end": "2026-11-23",
-   "debts": 175184.19,
-   "disb": 202924.85,
+   "debts": 198919.91,
+   "disb": 196321.14,
    "district": "06",
    "ici": "C",
    "id": "H6CO06116",
@@ -4436,8 +4436,8 @@
    "party_label": "Unaffiliated",
    "pcc": "C00926907",
    "race": "CO-H-06",
-   "receipts": 170541.86,
-   "self": 169891.86,
+   "receipts": 200971.91,
+   "self": 200321.91,
    "state": "CO"
   },
   "H6CO06157": {
@@ -5449,15 +5449,15 @@
    "state": "FL"
   },
   "H6FL16158": {
-   "coh": 6225.36,
-   "cvg_end": "2026-11-23",
+   "coh": 0.0,
+   "cvg_end": "2026-12-31",
    "debts": 901.48,
-   "disb": 1072236.22,
+   "disb": 1081092.14,
    "district": "16",
    "ici": "O",
    "id": "H6FL16158",
    "independent": false,
-   "indiv": 1034012.03,
+   "indiv": 1034062.03,
    "major": true,
    "name": "Kelly Kirschner",
    "name_raw": "KIRSCHNER, KELLY",
@@ -5468,7 +5468,7 @@
    "party_label": "DEM",
    "pcc": "C00949073",
    "race": "FL-H-16",
-   "receipts": 1078461.58,
+   "receipts": 1081092.14,
    "self": 502.0,
    "state": "FL"
   },
@@ -14809,10 +14809,10 @@
    "state": "FL"
   },
   "S6FL00798": {
-   "coh": 17404.4,
-   "cvg_end": "2026-11-23",
+   "coh": 3809.63,
+   "cvg_end": "2026-12-29",
    "debts": 0.0,
-   "disb": 995554.1,
+   "disb": 1009166.49,
    "district": "00",
    "ici": "C",
    "id": "S6FL00798",
@@ -14828,7 +14828,7 @@
    "party_label": "DEM",
    "pcc": "C00918474",
    "race": "FL-S",
-   "receipts": 1012958.5,
+   "receipts": 1012976.12,
    "self": 0.0,
    "state": "FL"
   },
@@ -15673,15 +15673,15 @@
    "state": "MA"
   },
   "S6MA00288": {
-   "coh": 2714.74,
-   "cvg_end": "2026-11-23",
-   "debts": 542.63,
-   "disb": 292578.69,
+   "coh": 0.0,
+   "cvg_end": "2026-12-31",
+   "debts": 0.0,
+   "disb": 295487.13,
    "district": "00",
    "ici": "C",
    "id": "S6MA00288",
    "independent": true,
-   "indiv": 292535.8,
+   "indiv": 292729.5,
    "major": false,
    "name": "Joseph Tache",
    "name_raw": "TACHE, JOSEPH",
@@ -15692,7 +15692,7 @@
    "party_label": "Other",
    "pcc": "C00920793",
    "race": "MA-S",
-   "receipts": 295293.43,
+   "receipts": 295487.13,
    "self": 620.0,
    "state": "MA"
   },
@@ -17551,7 +17551,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-30T08:30:38Z",
+ "fetched_at": "2026-12-31T10:33:24Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18493,11 +18493,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Wed, 30 Dec 2026 06:39:54 GMT",
+   "last_modified": "Thu, 31 Dec 2026 06:40:46 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Wed, 30 Dec 2026 06:39:42 GMT",
+   "last_modified": "Thu, 31 Dec 2026 06:40:34 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
