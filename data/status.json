@@ -1,27 +1,27 @@
 {
  "fec": {
-  "checked_at": "2027-01-01T02:11:06Z",
+  "checked_at": "2027-01-01T06:32:33Z",
   "error": "",
   "last_changed": "2026-12-31T10:33:21Z",
-  "last_success": "2027-01-01T02:11:06Z",
+  "last_success": "2027-01-01T06:32:33Z",
   "note": "FEC bulk files unchanged",
   "ok": true,
   "warnings": []
  },
  "markets": {
-  "checked_at": "2027-01-01T02:11:06Z",
+  "checked_at": "2027-01-01T06:32:33Z",
   "error": "",
-  "last_changed": "2027-01-01T02:11:06Z",
-  "last_success": "2027-01-01T02:11:06Z",
+  "last_changed": "2027-01-01T06:32:33Z",
+  "last_success": "2027-01-01T06:32:33Z",
   "note": "12 race markets (0 stale), 12 independent outcomes, 6 aggregate markets",
   "ok": true,
   "warnings": []
  },
  "votes": {
-  "checked_at": "2027-01-01T02:11:06Z",
+  "checked_at": "2027-01-01T06:32:33Z",
   "error": "",
-  "last_changed": "2027-01-01T02:11:06Z",
-  "last_success": "2027-01-01T02:11:06Z",
+  "last_changed": "2027-01-01T06:32:33Z",
+  "last_success": "2027-01-01T06:32:33Z",
   "note": "558 members, 1423 party-unity votes",
   "ok": true,
   "warnings": []
