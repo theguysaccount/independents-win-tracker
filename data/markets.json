@@ -71,53 +71,7 @@
   },
   {
    "id": "KXISENATEWON-26NOV03",
-   "outcomes": [
-    {
-     "ask": 1.0,
-     "bid": 0.0,
-     "id": "KXISENATEWON-26NOV03-AL1",
-     "label": "At least 1",
-     "last": 0.01,
-     "open_interest": 7296.74,
-     "prev_price": 0.01,
-     "price": 0.0,
-     "question": "Will the number of U.S. Senate seats won by candidates unaffiliated with a political party be at least 1 in the 2026 U.S. Senate elections?",
-     "resolved_at": "2026-11-18T04:05:39Z",
-     "result": "no",
-     "volume": 12920.63,
-     "volume_24h": 0.0
-    },
-    {
-     "ask": 1.0,
-     "bid": 0.0,
-     "id": "KXISENATEWON-26NOV03-AL2",
-     "label": "At least 2",
-     "last": 0.01,
-     "open_interest": 7058.88,
-     "prev_price": 0.01,
-     "price": 0.0,
-     "question": "Will the number of U.S. Senate seats won by candidates unaffiliated with a political party be at least 2 in the 2026 U.S. Senate elections?",
-     "resolved_at": "2026-11-18T04:05:39Z",
-     "result": "no",
-     "volume": 21153.79,
-     "volume_24h": 0.0
-    },
-    {
-     "ask": 1.0,
-     "bid": 0.0,
-     "id": "KXISENATEWON-26NOV03-AL3",
-     "label": "At least 3",
-     "last": 0.01,
-     "open_interest": 2633.43,
-     "prev_price": 0.01,
-     "price": 0.0,
-     "question": "Will the number of U.S. Senate seats won by candidates unaffiliated with a political party be at least 3 in the 2026 U.S. Senate elections?",
-     "resolved_at": "2026-11-18T04:05:39Z",
-     "result": "no",
-     "volume": 2957.86,
-     "volume_24h": 0.0
-    }
-   ],
+   "outcomes": [],
    "series": "KXISENATEWON",
    "source": "kalshi",
    "title": "How many Senate seats will Independents win in the Midterms?",
@@ -332,7 +286,7 @@
  ],
  "discovered_at": "2027-01-01T09:48:51Z",
  "errors": [],
- "fetched_at": "2027-01-01T09:48:51Z",
+ "fetched_at": "2027-01-01T15:19:05Z",
  "races": [
   {
    "id": "HOUSEAKAL-26",
