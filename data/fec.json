@@ -1081,10 +1081,10 @@
    "state": "ID"
   },
   "H2LA03105": {
-   "coh": 3940.01,
+   "coh": 743.09,
    "cvg_end": "2026-11-23",
    "debts": 2350.0,
-   "disb": 4101.79,
+   "disb": 7298.71,
    "district": "03",
    "ici": "C",
    "id": "H2LA03105",
@@ -5641,10 +5641,10 @@
    "state": "FL"
   },
   "H6FL19129": {
-   "coh": 34641.58,
+   "coh": 0.0,
    "cvg_end": "2026-11-23",
-   "debts": 5005000.0,
-   "disb": 3703960.33,
+   "debts": 4973324.1,
+   "disb": 5442627.42,
    "district": "19",
    "ici": "O",
    "id": "H6FL19129",
@@ -5655,13 +5655,13 @@
    "name_raw": "OBERWEIS, JAMES MR.",
    "office": "H",
    "other_loans": 0.0,
-   "pac": 9750.0,
+   "pac": 7250.0,
    "party": "REP",
    "party_label": "REP",
    "pcc": "C00898973",
    "race": "FL-H-19",
    "receipts": 5442627.42,
-   "self": 5007095.86,
+   "self": 5009595.86,
    "state": "FL"
   },
   "H6FL19137": {
@@ -14454,7 +14454,7 @@
    "debts": 0.0,
    "disb": 6880.43,
    "district": "00",
-   "ici": "",
+   "ici": "C",
    "id": "S4WV00407",
    "independent": false,
    "indiv": 6880.43,
@@ -15582,7 +15582,7 @@
    "debts": 0.0,
    "disb": 9678.5,
    "district": "00",
-   "ici": "",
+   "ici": "O",
    "id": "S6IL00730",
    "independent": false,
    "indiv": 575.0,
@@ -16374,7 +16374,7 @@
    "debts": 0.0,
    "disb": 8325.38,
    "district": "00",
-   "ici": "",
+   "ici": "O",
    "id": "S6MT00329",
    "independent": false,
    "indiv": 0.0,
@@ -16777,15 +16777,15 @@
    "state": "OK"
   },
   "S6OK04205": {
-   "coh": 1596.07,
-   "cvg_end": "2026-10-14",
+   "coh": 451.99,
+   "cvg_end": "2026-11-23",
    "debts": 0.0,
-   "disb": 14306.54,
+   "disb": 18575.02,
    "district": "00",
    "ici": "C",
    "id": "S6OK04205",
    "independent": true,
-   "indiv": 12240.0,
+   "indiv": 12630.21,
    "major": false,
    "name": "Ron Meinhardt",
    "name_raw": "MEINHARDT, RON",
@@ -16796,8 +16796,8 @@
    "party_label": "Independent",
    "pcc": "C00939058",
    "race": "OK-S",
-   "receipts": 15902.61,
-   "self": 3662.61,
+   "receipts": 19027.01,
+   "self": 6396.8,
    "state": "OK"
   },
   "S6OK04247": {
@@ -17286,7 +17286,7 @@
    "debts": 0.0,
    "disb": 11565.57,
    "district": "00",
-   "ici": "",
+   "ici": "C",
    "id": "S6TX00586",
    "independent": false,
    "indiv": 6665.57,
@@ -17430,7 +17430,7 @@
    "debts": 0.0,
    "disb": 102522.84,
    "district": "00",
-   "ici": "",
+   "ici": "C",
    "id": "S6WV00204",
    "independent": false,
    "indiv": 8339.65,
@@ -17551,7 +17551,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2026-12-31T10:33:24Z",
+ "fetched_at": "2027-01-01T09:48:51Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18493,11 +18493,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Thu, 31 Dec 2026 06:40:46 GMT",
+   "last_modified": "Fri, 01 Jan 2027 06:39:56 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Thu, 31 Dec 2026 06:40:34 GMT",
+   "last_modified": "Fri, 01 Jan 2027 06:39:45 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
