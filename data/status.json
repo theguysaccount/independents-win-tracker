@@ -1,27 +1,27 @@
 {
  "fec": {
-  "checked_at": "2027-01-02T06:21:37Z",
+  "checked_at": "2027-01-02T10:09:35Z",
   "error": "",
-  "last_changed": "2027-01-01T09:48:51Z",
-  "last_success": "2027-01-02T06:21:37Z",
-  "note": "FEC bulk files unchanged",
+  "last_changed": "2027-01-02T10:09:35Z",
+  "last_success": "2027-01-02T10:09:35Z",
+  "note": "122 independent filers listed",
   "ok": true,
   "warnings": []
  },
  "markets": {
-  "checked_at": "2027-01-02T06:21:37Z",
+  "checked_at": "2027-01-02T10:09:35Z",
   "error": "",
-  "last_changed": "2027-01-02T06:21:37Z",
-  "last_success": "2027-01-02T06:21:37Z",
+  "last_changed": "2027-01-02T10:09:35Z",
+  "last_success": "2027-01-02T10:09:35Z",
   "note": "kalshi discovery: 6 events; polymarket discovery: 6 events; 12 race markets (0 stale), 12 independent outcomes, 6 aggregate markets",
   "ok": true,
   "warnings": []
  },
  "votes": {
-  "checked_at": "2027-01-02T06:21:37Z",
+  "checked_at": "2027-01-02T10:09:35Z",
   "error": "",
   "last_changed": "2027-01-01T18:14:16Z",
-  "last_success": "2027-01-02T06:21:37Z",
+  "last_success": "2027-01-02T10:09:35Z",
   "note": "Voteview files unchanged",
   "ok": true,
   "warnings": []

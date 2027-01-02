@@ -3361,10 +3361,10 @@
    "state": "CA"
   },
   "H6CA18172": {
-   "coh": 3808.94,
-   "cvg_end": "2026-11-23",
+   "coh": 1095.09,
+   "cvg_end": "2026-12-31",
    "debts": 61888.97,
-   "disb": 116162.75,
+   "disb": 118876.6,
    "district": "18",
    "ici": "C",
    "id": "H6CA18172",
@@ -17551,7 +17551,7 @@
   "independent_filers_listed": 122
  },
  "cycle": 2026,
- "fetched_at": "2027-01-01T09:48:51Z",
+ "fetched_at": "2027-01-02T10:09:38Z",
  "races": {
   "AK-H-00": [
    "H2AK01083",
@@ -18493,11 +18493,11 @@
  },
  "source": {
   "cn": {
-   "last_modified": "Fri, 01 Jan 2027 06:39:56 GMT",
+   "last_modified": "Sat, 02 Jan 2027 06:46:17 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/cn26.zip"
   },
   "weball": {
-   "last_modified": "Fri, 01 Jan 2027 06:39:45 GMT",
+   "last_modified": "Sat, 02 Jan 2027 06:46:06 GMT",
    "url": "https://www.fec.gov/files/bulk-downloads/2026/weball26.zip"
   }
  }
